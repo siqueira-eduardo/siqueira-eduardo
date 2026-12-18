@@ -1,63 +1,57 @@
 # Eduardo Siqueira
 
-**Suporte Técnico | Help Desk | Tecnologia da Informação**
+**Suporte Técnico | Help Desk | Desenvolvimento de Sistemas | Ouricuri-PE**
 
-Profissional com formação técnica em **Informática** e **Administração**, experiência com atendimento ao usuário e utilização operacional de sistemas ERP. Direciono minha trajetória para suporte técnico, Help Desk, diagnóstico de problemas e melhoria de processos.
-
-Atualmente curso **Bacharelado em Tecnologia da Informação na Universidade Federal de Mato Grosso do Sul (UFMS)**, com previsão de conclusão em 2028.
+Profissional de Tecnologia da Informação com formação técnica em **Informática** e **Administração**, experiência com atendimento ao usuário, sistemas ERP e desenvolvimento de sistemas web. Atuo como técnico de Help Desk na **Vita Sertão**, com atendimento presencial e remoto em 10 cidades do Sertão do Araripe (PE).
 
 ---
 
-## Sobre mim
+## Projeto em destaque
 
-- 🖥️ Foco profissional: suporte técnico, Help Desk e atendimento ao usuário.
-- 💼 Atuo como técnico de Help Desk na **Vita Sertão**, com atendimento presencial e remoto em 10 cidades do Sertão do Araripe (PE).
-- 🛡️ Próximo passo na carreira: segurança da informação, com meta de atuar em SOC Nível 1.
-- 🧰 Experiência com sistemas ERP: **Gdoor, Velo e Digisat**.
-- 🏢 Experiência no IBGE como Agente Censitário Supervisor, com acompanhamento, organização e suporte às equipes de campo.
-- 📚 Formação técnica em Informática e Administração.
-- 🎓 Bacharelado em Tecnologia da Informação — UFMS (2024–2028).
+### [Campeonatos Municipais de Ouricuri](https://campeonatos-municipais-ouricuri.vercel.app/)
+Portal oficial dos campeonatos municipais de Ouricuri-PE, no ar com dados reais: jogos, resultados, classificação, artilharia e equipes, além de súmula digital, área restrita para equipes e atletas, ouvidoria com protocolo e documentos oficiais. Em dezembro de 2026 eram **80 equipes, 138 partidas e 196 gols** registrados. Sistema construído com Next.js, TypeScript, Supabase e Vercel; o repositório permanece privado durante o desenvolvimento.
 
-## Competências
-
-| Área | Conhecimentos e experiência |
-| --- | --- |
-| Suporte de TI | Atendimento ao usuário, levantamento de informações e diagnóstico inicial |
-| Sistemas | Utilização e apoio operacional em sistemas ERP |
-| ERP | Gdoor, Velo e Digisat |
-| Rotinas administrativas | Organização de informações, processos e atendimento |
-| Tecnologia | Estudos em hardware, redes e sistemas operacionais |
-
-## Portfólio de Suporte Técnico
-
-### [Portfólio Help Desk](https://github.com/siqueira-eduardo/portfolio-suporte-tecnico)
-Documentação de atendimento, modelos de chamados, roteiros de diagnóstico e materiais de estudo em hardware, redes e sistemas operacionais.
-
-## Projetos
+## Outros projetos
 
 ### [Atlético Champions](https://github.com/siqueira-eduardo/atletico-champions)
 Sistema de gerenciamento de competições esportivas, com classificação, súmulas, estatísticas e gestão de elencos.
 
 ### [Agenda](https://github.com/siqueira-eduardo/Agenda)
-Legado: aplicação web de organização pessoal, estudos, metas e rotina familiar, com assistente de IA (React, TypeScript, Firebase e Gemini).
+Aplicação web de organização pessoal, estudos, metas e rotina, com assistente de IA (React, TypeScript, Firebase e Gemini).
+
+### [Portfólio de Suporte Técnico](https://github.com/siqueira-eduardo/portfolio-suporte-tecnico)
+Documentação de atendimento, modelos de chamados, roteiros de diagnóstico e materiais de estudo em hardware, redes e sistemas operacionais.
+
+### [Libras](https://github.com/siqueira-eduardo/Libras) · [Treinador de Xadrez](https://github.com/siqueira-eduardo/Treinador-de-xadrez-)
+Projetos em TypeScript voltados à Língua Brasileira de Sinais e ao treinamento de xadrez.
 
 ### [Calculadora](https://github.com/siqueira-eduardo/Calculadora-)
 Calculadora de linha de comando em Java, com as quatro operações e tratamento de divisão por zero.
 
-> Também desenvolvo um sistema de gestão dos Campeonatos Municipais de Ouricuri, com funcionalidades para equipes, atletas, partidas, súmulas e classificação. O repositório permanece privado durante o desenvolvimento.
+## Sobre mim
 
-## Atualmente
+- 🖥️ Foco profissional: suporte técnico, Help Desk, atendimento ao usuário e desenvolvimento de sistemas que resolvem problema real.
+- 🧰 Experiência com sistemas ERP: **Gdoor, Velo e Digisat**.
+- 🏢 Experiência no IBGE como Agente Censitário Supervisor, com acompanhamento, organização e suporte às equipes de campo.
+- 🛡️ Próximo passo na carreira: segurança da informação, com meta de atuar em SOC Nível 1.
+- 📚 Formação técnica em Informática e Administração.
 
-- Aprofundando conhecimentos em suporte técnico e Help Desk.
-- Estudando redes e fundamentos de segurança da informação.
-- Estudando ferramentas e boas práticas de tecnologia da informação.
-- Desenvolvendo projetos digitais para resolver problemas práticos.
+## Competências
 
-## Formação e qualificações
+| Área | Conhecimentos e experiência |
+| --- | --- |
+| Suporte de TI | Atendimento ao usuário, levantamento de informações e diagnóstico |
+| Desenvolvimento | TypeScript, React, Next.js, JavaScript, Java, Supabase, Vercel |
+| Sistemas | Utilização e apoio operacional em sistemas ERP |
+| ERP | Gdoor, Velo e Digisat |
+| Rotinas administrativas | Organização de informações, processos e atendimento |
+| Tecnologia | Hardware, redes e sistemas operacionais |
 
-- Técnico em Informática.
-- Técnico em Administração.
-- Bacharelado em Tecnologia da Informação — UFMS, em andamento (2024–2028).
+## Formação em andamento
+
+- Bacharelado em Tecnologia da Informação — UFMS (EaD)
+- Sistemas de Informação — UniFatecie
+- Gestão Pública — Unioeste (EaD)
 
 ### Certificações
 
@@ -66,14 +60,11 @@ Calculadora de linha de comando em Java, com as quatro operações e tratamento 
 - DIO — **Introdução a Banco de Dados Relacionais (SQL)** (2024)
 - LinkedIn Learning — **Excel 2019 Fórmulas e Funções Avançadas** e **Excel PROCV e PROCX**
 
-## Estatísticas do GitHub
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=siqueira-eduardo&show_icons=true&hide_title=true&hide=prs&include_all_commits=true&count_private=true)
-
 ## Contato
 
 - **E-mail:** [eduardosiqueir20@gmail.com](mailto:eduardosiqueir20@gmail.com)
 - **LinkedIn:** [Eduardo Silva de Siqueira](https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a)
+- **Instagram:** [@_eduardo.siqueira_](https://instagram.com/_eduardo.siqueira_)
 - **GitHub:** [github.com/siqueira-eduardo](https://github.com/siqueira-eduardo)
 
 ---
