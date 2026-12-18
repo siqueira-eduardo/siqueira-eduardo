@@ -15,6 +15,9 @@ Portal oficial dos campeonatos municipais de Ouricuri-PE, no ar com dados reais:
 
 ## Outros projetos
 
+### [Simulador da Reforma Tributária](https://simulador-reforma-tributaria-mocha.vercel.app) · [código](https://github.com/siqueira-eduardo/simulador-reforma-tributaria)
+Simulador web de CBS e IBS com as alíquotas oficiais de 2026 e simulação de 2027, conferido contra a calculadora oficial da Receita Federal.
+
 ### [Atlético Champions](https://github.com/siqueira-eduardo/atletico-champions)
 Sistema de gerenciamento de competições esportivas, com classificação, súmulas, estatísticas e gestão de elencos.
 
@@ -37,6 +40,7 @@ Calculadora de linha de comando em Java, com as quatro operações e tratamento 
 - 🏢 Experiência no IBGE como Agente Censitário Supervisor, com acompanhamento, organização e suporte às equipes de campo.
 - 🛡️ Próximo passo na carreira: segurança da informação, com meta de atuar em SOC Nível 1.
 - 📚 Formação técnica em Informática e Administração.
+- 🧭 Frentes em desenvolvimento: presença local no Google para comércios, sistemas de gestão sob medida, vídeo 3D a partir de plantas e curso de IA presencial.
 
 ## Competências
 
