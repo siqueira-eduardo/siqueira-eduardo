@@ -9,6 +9,8 @@ Profissional de Tecnologia da Informação com formação técnica em **Informá
 ## Projeto em destaque
 
 ### [Campeonatos Municipais de Ouricuri](https://campeonatos-municipais-ouricuri.vercel.app/)
+![Portal Campeonatos Municipais de Ouricuri](https://image.thum.io/get/width/1200/crop/800/noanimate/https://campeonatos-municipais-ouricuri.vercel.app/)
+
 Portal oficial dos campeonatos municipais de Ouricuri-PE, no ar com dados reais: jogos, resultados, classificação, artilharia e equipes, além de súmula digital, área restrita para equipes e atletas, ouvidoria com protocolo e documentos oficiais. Em dezembro de 2026 eram **80 equipes, 138 partidas e 196 gols** registrados. Sistema construído com Next.js, TypeScript, Supabase e Vercel; o repositório permanece privado durante o desenvolvimento.
 
 ## Outros projetos
