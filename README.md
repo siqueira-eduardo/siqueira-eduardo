@@ -4,6 +4,8 @@
 
 Profissional de Tecnologia da Informação com formação técnica em **Informática** e **Administração**, experiência com atendimento ao usuário, sistemas ERP e desenvolvimento de sistemas web. Atuo como técnico de Help Desk na **Vita Sertão**, com atendimento presencial e remoto em 10 cidades do Sertão do Araripe (PE).
 
+**Aberto a oportunidades** em Suporte Técnico, Help Desk e TI · [LinkedIn](https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a) · [E-mail](mailto:eduardosiqueir20@gmail.com)
+
 ---
 
 ## Projeto em destaque
@@ -27,8 +29,11 @@ Aplicação web de organização pessoal, estudos, metas e rotina, com assistent
 ### [Portfólio de Suporte Técnico](https://github.com/siqueira-eduardo/portfolio-suporte-tecnico)
 Documentação de atendimento, modelos de chamados, roteiros de diagnóstico e materiais de estudo em hardware, redes e sistemas operacionais.
 
-### [Libras](https://github.com/siqueira-eduardo/Libras) · [Treinador de Xadrez](https://github.com/siqueira-eduardo/Treinador-de-xadrez-)
-Projetos em TypeScript voltados à Língua Brasileira de Sinais e ao treinamento de xadrez.
+### [Libras](https://github.com/siqueira-eduardo/Libras)
+Protótipo de acessibilidade em desenvolvimento: reconhece pela câmera gestos cadastrados pela própria pessoa, sem salvar nem enviar vídeo (TypeScript e MediaPipe).
+
+### [Treinador de Xadrez](https://github.com/siqueira-eduardo/Treinador-de-xadrez-)
+Projeto em TypeScript voltado ao treinamento de xadrez.
 
 ### [Calculadora](https://github.com/siqueira-eduardo/Calculadora-)
 Calculadora de linha de comando em Java, com as quatro operações e tratamento de divisão por zero.
@@ -36,7 +41,6 @@ Calculadora de linha de comando em Java, com as quatro operações e tratamento 
 ## Sobre mim
 
 - 🖥️ Foco profissional: suporte técnico, Help Desk, atendimento ao usuário e desenvolvimento de sistemas que resolvem problema real.
-- 🧰 Experiência com sistemas ERP: **Gdoor, Velo e Digisat**.
 - 🏢 Experiência no IBGE como Agente Censitário Supervisor, com acompanhamento, organização e suporte às equipes de campo.
 - 🛡️ Próximo passo na carreira: segurança da informação, com meta de atuar em SOC Nível 1.
 - 📚 Formação técnica em Informática e Administração.
@@ -48,8 +52,7 @@ Calculadora de linha de comando em Java, com as quatro operações e tratamento 
 | --- | --- |
 | Suporte de TI | Atendimento ao usuário, levantamento de informações e diagnóstico |
 | Desenvolvimento | TypeScript, React, Next.js, JavaScript, Java, Supabase, Vercel |
-| Sistemas | Utilização e apoio operacional em sistemas ERP |
-| ERP | Gdoor, Velo e Digisat |
+| Sistemas ERP | Utilização e apoio operacional em Gdoor, Velo e Digisat |
 | Rotinas administrativas | Organização de informações, processos e atendimento |
 | Tecnologia | Hardware, redes e sistemas operacionais |
 
@@ -71,8 +74,4 @@ Calculadora de linha de comando em Java, com as quatro operações e tratamento 
 - **E-mail:** [eduardosiqueir20@gmail.com](mailto:eduardosiqueir20@gmail.com)
 - **LinkedIn:** [Eduardo Silva de Siqueira](https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a)
 - **Instagram:** [@_eduardo.siqueira_](https://instagram.com/_eduardo.siqueira_)
-- **GitHub:** [github.com/siqueira-eduardo](https://github.com/siqueira-eduardo)
 
----
-
-*Aberto a oportunidades na área de Suporte Técnico, Help Desk e Tecnologia da Informação.*
