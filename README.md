@@ -1,45 +1,44 @@
-# Eduardo Siqueira
+<img src="img/capa.png" width="100%" alt="Eduardo Siqueira, suporte de TI e desenvolvimento web">
 
-**Suporte Técnico | Help Desk | Desenvolvimento de Sistemas | Ouricuri-PE**
+Sou técnico de Help Desk na **Vita Sertão**, em Ouricuri-PE. Atendo 10 cidades do Sertão do Araripe, presencialmente e a distância, e desenvolvo sistemas web. **Aberto a oportunidades** em suporte técnico, Help Desk e TI.
 
-Profissional de Tecnologia da Informação com formação técnica em **Informática** e **Administração**, experiência com atendimento ao usuário, sistemas ERP e desenvolvimento de sistemas web. Atuo como técnico de Help Desk na **Vita Sertão**, com atendimento presencial e remoto em 10 cidades do Sertão do Araripe (PE).
+<a href="https://siqueira-eduardo.github.io/"><img src="img/botao-site.svg" height="42" alt="Ver meu site"></a>
+<a href="https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a"><img src="img/botao-linkedin.svg" height="42" alt="LinkedIn"></a>
+<a href="mailto:eduardosiqueir20@gmail.com"><img src="img/botao-email.svg" height="42" alt="E-mail"></a>
 
-**Aberto a oportunidades** em Suporte Técnico, Help Desk e TI · [LinkedIn](https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a) · [E-mail](mailto:eduardosiqueir20@gmail.com)
+## Projetos
 
----
-
-## Projeto em destaque
+<a href="https://campeonatos-municipais-ouricuri.vercel.app/"><img src="img/campeonatos.webp" width="100%" alt="Portal Campeonatos Municipais de Ouricuri"></a>
 
 ### [Campeonatos Municipais de Ouricuri](https://campeonatos-municipais-ouricuri.vercel.app/)
-![Portal Campeonatos Municipais de Ouricuri](https://image.thum.io/get/width/1200/crop/800/noanimate/https://campeonatos-municipais-ouricuri.vercel.app/)
 
-Portal oficial dos campeonatos municipais de Ouricuri-PE, no ar com dados reais: jogos, resultados, classificação, artilharia e equipes, além de súmula digital, área restrita para equipes e atletas, ouvidoria com protocolo e documentos oficiais. Em dezembro de 2026 eram **80 equipes, 138 partidas e 196 gols** registrados. Sistema construído com Next.js, TypeScript, Supabase e Vercel; o repositório permanece privado durante o desenvolvimento.
+Portal oficial dos campeonatos do município, com **80 equipes e 138 jogos**: resultados, classificação, artilharia, súmula digital, área restrita para equipes e atletas e ouvidoria com protocolo. Next.js, TypeScript, Supabase e Vercel. O código é privado.
 
-## Outros projetos
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://siqueira-eduardo.github.io/prancheta-atletico-paraiso/"><img src="img/prancheta.webp" width="100%" alt="Prancheta tática"></a>
+<h3>Prancheta tática</h3>
+<p>Jogadas animadas, controle da partida e elenco do Atlético Paraíso. Funciona sem internet e instala no celular.</p>
+<p><a href="https://siqueira-eduardo.github.io/prancheta-atletico-paraiso/">Abrir</a> | <a href="https://github.com/siqueira-eduardo/prancheta-atletico-paraiso">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://simulador-reforma-tributaria-mocha.vercel.app"><img src="img/simulador.webp" width="100%" alt="Simulador da Reforma Tributária"></a>
+<h3>Simulador da Reforma Tributária</h3>
+<p>CBS e IBS com as alíquotas oficiais de 2026 e simulação de 2027, conferido contra a calculadora da Receita Federal.</p>
+<p><a href="https://simulador-reforma-tributaria-mocha.vercel.app">Abrir</a> | <a href="https://github.com/siqueira-eduardo/simulador-reforma-tributaria">Código</a></p>
+</td>
+</tr>
+</table>
 
-### [Prancheta Tática do Atlético Paraíso](https://siqueira-eduardo.github.io/prancheta-atletico-paraiso/) · [código](https://github.com/siqueira-eduardo/prancheta-atletico-paraiso)
-Prancheta para o time Atlético Paraíso (Ouricuri-PE): jogadas animadas, controle da partida, elenco e textos para o grupo. Funciona sem internet, instala no celular e tem sincronização opcional pela conta Google (JavaScript e Firebase).
-
-### [Simulador da Reforma Tributária](https://simulador-reforma-tributaria-mocha.vercel.app) · [código](https://github.com/siqueira-eduardo/simulador-reforma-tributaria)
-Simulador web de CBS e IBS com as alíquotas oficiais de 2026 e simulação de 2027, conferido contra a calculadora oficial da Receita Federal.
-
-### [Atlético Champions](https://github.com/siqueira-eduardo/atletico-champions)
-Sistema de gerenciamento de competições esportivas, com classificação, súmulas, estatísticas e gestão de elencos.
-
-### [Agenda](https://github.com/siqueira-eduardo/Agenda)
-Aplicação web de organização pessoal, estudos, metas e rotina, com assistente de IA (React, TypeScript, Firebase e Gemini).
-
-### [Portfólio de Suporte Técnico](https://github.com/siqueira-eduardo/portfolio-suporte-tecnico)
-Documentação de atendimento, modelos de chamados, roteiros de diagnóstico e materiais de estudo em hardware, redes e sistemas operacionais.
-
-### [Libras](https://github.com/siqueira-eduardo/Libras)
-Protótipo de acessibilidade em desenvolvimento: reconhece pela câmera gestos cadastrados pela própria pessoa, sem salvar nem enviar vídeo (TypeScript e MediaPipe).
-
-### [Treinador de Xadrez](https://github.com/siqueira-eduardo/Treinador-de-xadrez-)
-Projeto em TypeScript voltado ao treinamento de xadrez.
-
-### [Calculadora](https://github.com/siqueira-eduardo/Calculadora-)
-Calculadora de linha de comando em Java, com as quatro operações e tratamento de divisão por zero.
+| Projeto | O que é |
+| --- | --- |
+| [Portfólio de suporte técnico](https://github.com/siqueira-eduardo/portfolio-suporte-tecnico) | Modelos de chamados, roteiros de diagnóstico e estudos em hardware, redes e sistemas operacionais |
+| [Libras](https://github.com/siqueira-eduardo/Libras) | Protótipo que reconhece pela câmera gestos cadastrados pela própria pessoa, sem salvar nem enviar vídeo |
+| [Atlético Champions](https://github.com/siqueira-eduardo/atletico-champions) | Gestão de competições esportivas, com classificação, súmulas, estatísticas e elencos |
+| [Agenda](https://github.com/siqueira-eduardo/Agenda) | Organização pessoal, estudos e metas, com assistente de IA |
+| [Treinador de Xadrez](https://github.com/siqueira-eduardo/Treinador-de-xadrez-) | Projeto em TypeScript voltado ao treinamento de xadrez |
+| [Calculadora](https://github.com/siqueira-eduardo/Calculadora-) | Calculadora de linha de comando em Java |
 
 ## Sobre mim
 
