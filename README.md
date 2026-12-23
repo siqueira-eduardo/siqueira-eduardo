@@ -75,5 +75,5 @@ Portal oficial dos campeonatos do município, com **80 equipes e 138 jogos**: re
 
 - **E-mail:** [eduardosiqueir20@gmail.com](mailto:eduardosiqueir20@gmail.com)
 - **LinkedIn:** [Eduardo Silva de Siqueira](https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a)
-- **Instagram:** [@_eduardo.siqueira_](https://instagram.com/_eduardo.siqueira_)
+- **Instagram:** [@\_eduardo.siqueira\_](https://instagram.com/_eduardo.siqueira_)
 
