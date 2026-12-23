@@ -17,6 +17,9 @@ Portal oficial dos campeonatos municipais de Ouricuri-PE, no ar com dados reais:
 
 ## Outros projetos
 
+### [Prancheta Tática do Atlético Paraíso](https://siqueira-eduardo.github.io/prancheta-atletico-paraiso/) · [código](https://github.com/siqueira-eduardo/prancheta-atletico-paraiso)
+Prancheta para o time Atlético Paraíso (Ouricuri-PE): jogadas animadas, controle da partida, elenco e textos para o grupo. Funciona sem internet, instala no celular e tem sincronização opcional pela conta Google (JavaScript e Firebase).
+
 ### [Simulador da Reforma Tributária](https://simulador-reforma-tributaria-mocha.vercel.app) · [código](https://github.com/siqueira-eduardo/simulador-reforma-tributaria)
 Simulador web de CBS e IBS com as alíquotas oficiais de 2026 e simulação de 2027, conferido contra a calculadora oficial da Receita Federal.
 
