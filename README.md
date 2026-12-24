@@ -17,6 +17,16 @@ Portal oficial dos campeonatos do município, com **80 equipes e 138 jogos**: re
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://siqueira-eduardo.github.io/Treinador-de-xadrez-/"><img src="img/xadrez.webp" width="100%" alt="Treinador de xadrez"></a>
+</td>
+<td width="50%" valign="top">
+<h3>Treinador de xadrez</h3>
+<p>Plano diário para chegar a 1500 de rating: aulas interativas, cerca de 6.500 exercícios, partidas contra o computador e revisão que explica cada erro. O motor Stockfish roda no navegador. TypeScript e Supabase.</p>
+<p><a href="https://siqueira-eduardo.github.io/Treinador-de-xadrez-/">Abrir</a> | <a href="https://github.com/siqueira-eduardo/Treinador-de-xadrez-">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://siqueira-eduardo.github.io/prancheta-atletico-paraiso/"><img src="img/prancheta.webp" width="100%" alt="Prancheta tática"></a>
 <h3>Prancheta tática</h3>
 <p>Jogadas animadas, controle da partida e elenco do Atlético Paraíso. Funciona sem internet e instala no celular.</p>
@@ -33,12 +43,11 @@ Portal oficial dos campeonatos do município, com **80 equipes e 138 jogos**: re
 
 | Projeto | O que é |
 | --- | --- |
-| [Portfólio de suporte técnico](https://github.com/siqueira-eduardo/portfolio-suporte-tecnico) | Modelos de chamados, roteiros de diagnóstico e estudos em hardware, redes e sistemas operacionais |
+| [Portfólio de suporte técnico](https://github.com/siqueira-eduardo/portfolio-suporte-tecnico) | Modelos de chamados, roteiros de diagnóstico, cenários resolvidos e laboratório de análise de logs |
 | [Libras](https://github.com/siqueira-eduardo/Libras) | Protótipo que reconhece pela câmera gestos cadastrados pela própria pessoa, sem salvar nem enviar vídeo |
 | [Atlético Champions](https://github.com/siqueira-eduardo/atletico-champions) | Gestão de competições esportivas, com classificação, súmulas, estatísticas e elencos |
 | [Agenda](https://github.com/siqueira-eduardo/Agenda) | Organização pessoal, estudos e metas, com assistente de IA |
-| [Treinador de Xadrez](https://github.com/siqueira-eduardo/Treinador-de-xadrez-) | Projeto em TypeScript voltado ao treinamento de xadrez |
-| [Calculadora](https://github.com/siqueira-eduardo/Calculadora-) | Calculadora de linha de comando em Java |
+| [Calculadora](https://github.com/siqueira-eduardo/Calculadora-) | Calculadora em Java com 8 operações, no terminal e em janela, com testes automáticos |
 
 ## Sobre mim
 
