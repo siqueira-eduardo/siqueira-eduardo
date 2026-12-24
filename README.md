@@ -2,7 +2,7 @@
 
 Sou técnico de Help Desk na **Vita Sertão**, em Ouricuri-PE. Atendo 10 cidades do Sertão do Araripe, presencialmente e a distância, e desenvolvo sistemas web. **Aberto a oportunidades** em suporte técnico, Help Desk e TI.
 
-<a href="https://siqueira-eduardo.github.io/"><img src="img/botao-site.svg" height="42" alt="Ver meu site"></a>
+<a href="https://siqueira-eduardo.vercel.app/"><img src="img/botao-site.svg" height="42" alt="Ver meu site"></a>
 <a href="https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a"><img src="img/botao-linkedin.svg" height="42" alt="LinkedIn"></a>
 <a href="mailto:eduardosiqueir20@gmail.com"><img src="img/botao-email.svg" height="42" alt="E-mail"></a>
 
