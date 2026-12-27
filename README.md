@@ -1,29 +1,24 @@
 <a href="https://siqueira-eduardo.github.io/">
 <picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="img/estrada-parada.webp">
-<img src="img/estrada.webp" width="100%" alt="Eduardo Siqueira: sites, sistemas e suporte de TI. Uma moto cruza o Sertão em xilogravura, do amanhecer à noite, passando por cada projeto.">
+<source media="(prefers-reduced-motion: reduce)" srcset="img/abertura-parada.webp">
+<img src="img/abertura.webp" width="100%" alt="Eduardo Siqueira, Tecnologia da Informação. Sites e sistemas para o seu negócio. Um celular mostra, em sequência, o site de uma pizzaria, de uma loja, de uma clínica e de um campeonato.">
 </picture>
 </a>
 
-### Atendo o chamado e construo o sistema que falta.
+Faço sites e sistemas que o cliente usa pelo celular. Trabalho com suporte de TI e estou **aberto a projetos freelance**.
 
-Sou técnico de Help Desk na **Vita Sertão**, em Ouricuri-PE. Atendo 10 cidades do Sertão do Araripe, presencialmente e a distância, e desenvolvo sites e sistemas web. **Aberto a projetos freelance.**
+**[Ver o portfólio funcionando](https://siqueira-eduardo.github.io/)** | [WhatsApp](https://wa.me/5587991807592?text=Oi%2C%20Eduardo!%20Vi%20o%20seu%20perfil%20no%20GitHub%20e%20quero%20conversar.) | [LinkedIn](https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a) | [E-mail](mailto:eduardosiqueir20@gmail.com)
 
-A estrada aí em cima é o meu site. Lá ela é em 3D: um telefone toca, você atende e o chamado corre pelo fio até cada projeto.
-
-<a href="https://siqueira-eduardo.github.io/"><img src="img/botao-site.webp" height="44" alt="Entrar no site"></a>
-<a href="https://wa.me/5587991807592"><img src="img/botao-whatsapp.webp" height="44" alt="WhatsApp"></a>
-<a href="https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a"><img src="img/botao-linkedin.webp" height="44" alt="LinkedIn"></a>
-<a href="mailto:eduardosiqueir20@gmail.com"><img src="img/botao-email.webp" height="44" alt="E-mail"></a>
-
-## No varal
+## Trabalhos
 
 <p align="center">
-<a href="https://naty-maison-catalogo.pages.dev/"><img src="img/cordel-naty.webp" width="49%" alt="Naty Maison: catálogo de moda em 3D em que cada cor é um cômodo da casa. Prévia, em aprovação pela loja."></a><a href="https://eduannycaetano.com.br/"><img src="img/cordel-eduanny.webp" width="49%" alt="Dra. Eduanny Caetano: site de estética em que o sol atravessa um cobogó, com a luz calculada na hora."></a>
-<a href="https://wilson-pizzas-ouricuri.vercel.app/"><img src="img/cordel-wilson.webp" width="49%" alt="Wilson Pizzas: o cliente monta a pizza com o dedo e leva o pedido pronto ao WhatsApp. Demonstração."></a><a href="https://nossa-pizza-ouricuri.vercel.app/"><img src="img/cordel-nossa.webp" width="49%" alt="Nossa Pizza: até três sabores na mesma pizza, com letreiro de neon. Demonstração."></a>
-<a href="https://campeonatos-municipais-ouricuri.vercel.app/"><img src="img/cordel-campeonatos.webp" width="49%" alt="Campeonatos de Ouricuri: portal oficial com 80 equipes, 138 jogos, súmula digital e ouvidoria com protocolo."></a><a href="https://siqueira-eduardo.github.io/Treinador-de-xadrez-/"><img src="img/cordel-xadrez.webp" width="49%" alt="Treinador de xadrez: aulas, cerca de 6.500 exercícios e o Stockfish rodando no navegador."></a>
-<a href="https://simulador-reforma-tributaria-mocha.vercel.app"><img src="img/cordel-simulador.webp" width="49%" alt="Simulador da Reforma Tributária: CBS e IBS com as alíquotas oficiais de 2026."></a><a href="https://siqueira-eduardo.github.io/prancheta-atletico-paraiso/"><img src="img/cordel-prancheta.webp" width="49%" alt="Prancheta tática: jogadas animadas e elenco do Atlético Paraíso. Funciona sem internet."></a>
+<a href="https://eduannycaetano.com.br/"><img src="img/eduanny.webp" width="49%" alt="Dra. Eduanny Caetano: site de clínica de estética, no ar com domínio próprio."></a> <a href="https://campeonatos-municipais-ouricuri.vercel.app/"><img src="img/campeonatos.webp" width="49%" alt="Campeonatos de Ouricuri: portal com 80 equipes, 138 jogos, súmula digital e ouvidoria."></a>
+<a href="https://wilson-pizzas-ouricuri.vercel.app/"><img src="img/wilson.webp" width="49%" alt="Wilson Pizzas: o cliente monta a pizza e vê o total na hora. Demonstração."></a> <a href="https://nossa-pizza-ouricuri.vercel.app/"><img src="img/nossa.webp" width="49%" alt="Nossa Pizza: até três sabores na mesma pizza. Demonstração."></a>
+<a href="https://naty-maison-catalogo.pages.dev/"><img src="img/naty.webp" width="49%" alt="Naty Maison: catálogo de roupas em 3D. Prévia, em aprovação pela loja."></a> <a href="https://siqueira-eduardo.github.io/Treinador-de-xadrez-/"><img src="img/xadrez.webp" width="49%" alt="Treinador de xadrez: aulas, cerca de 6.500 exercícios e revisão que explica cada erro."></a>
+<a href="https://simulador-reforma-tributaria-mocha.vercel.app"><img src="img/simulador.webp" width="49%" alt="Simulador da Reforma Tributária: CBS e IBS com as alíquotas de 2026."></a> <a href="https://siqueira-eduardo.github.io/prancheta-atletico-paraiso/"><img src="img/prancheta.webp" width="49%" alt="Prancheta tática: jogadas animadas e elenco. Funciona sem internet."></a>
 </p>
+
+As duas pizzarias são demonstrações e não enviam pedidos. O catálogo da Naty Maison é uma prévia, em aprovação pela loja.
 
 ### Código aberto
 
@@ -40,14 +35,13 @@ A estrada aí em cima é o meu site. Lá ela é em 3D: um telefone toca, você a
 
 O código do portal dos campeonatos e dos sites de clientes é privado.
 
-## Quem atende do outro lado
+## Experiência
 
-**Hoje:** Help Desk na Vita Sertão, com atendimento, diagnóstico e suporte presencial e remoto.<br>
-**Antes:** Agente Censitário Supervisor no IBGE, com organização e suporte às equipes de campo.<br>
-**Próxima parada:** segurança da informação, com a meta de atuar em um SOC Nível 1.<br>
-**Também em andamento:** presença no Google para comércios, sistemas sob medida, vídeo 3D a partir de plantas e curso de IA presencial.
+- **Help Desk, Vita Sertão:** atendimento, diagnóstico e suporte presencial e remoto em 10 cidades.
+- **Agente Censitário Supervisor, IBGE:** organização e suporte das equipes de campo no Censo 2022.
+- **Próximo passo:** segurança da informação, com a meta de atuar em um SOC Nível 1.
 
-| Ofício | Ferramentas |
+| Área | Ferramentas |
 | --- | --- |
 | Web | TypeScript, JavaScript, React, Next.js, Three.js, WebGL |
 | Dados e publicação | Supabase, Vercel, Cloudflare |
@@ -68,13 +62,6 @@ O código do portal dos campeonatos e dos sites de clientes é privado.
 
 </details>
 
-<br>
+**Tem um negócio e quer um site ou um sistema? [Me chame no WhatsApp](https://wa.me/5587991807592?text=Oi%2C%20Eduardo!%20Vi%20o%20seu%20perfil%20no%20GitHub%20e%20quero%20conversar.).**
 
-<a href="https://wa.me/5587991807592">
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="img/ligar-parado.webp">
-<img src="img/ligar.webp" width="100%" alt="Agora é a sua vez de ligar. Toque para falar comigo no WhatsApp.">
-</picture>
-</a>
-
-[eduardosiqueir20@gmail.com](mailto:eduardosiqueir20@gmail.com) | [LinkedIn](https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a) | [Instagram @siqueira.enterprise](https://instagram.com/siqueira.enterprise)
+Instagram: [@siqueira.enterprise](https://instagram.com/siqueira.enterprise)
